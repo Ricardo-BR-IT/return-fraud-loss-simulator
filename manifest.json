@@ -1,0 +1,63 @@
+{
+  "schema_version": "4.0",
+  "slug": "return-fraud-loss-simulator",
+  "name": "Return Fraud Loss Simulator",
+  "platform": "apify",
+  "niche": "Apify Store • E‑commerce Return Fraud Risk Analyzer",
+  "pitch_summary": "Identify hidden fraud loss and cut it by up to 30% – saving R$5 000+/month with a 10‑second instant simulation.",
+  "price_display": "$49/mo",
+  "actions": [
+    "run_return_fraud_simulation",
+    "save_fraud_report",
+    "get_fraud_history"
+  ],
+  "sample_payload": {
+    "average_order_value": 120.5,
+    "monthly_orders": 2000,
+    "current_return_rate": 0.12,
+    "fraud_detection_rate": 0.6,
+    "average_fraud_loss": 80,
+    "currency": "BRL"
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/return-fraud-loss-simulator/checkout.php?plan=Pro&amount=49.0&currency=usd",
+  "value_hook": "Instantly see how much money you lose to return fraud in 10 seconds – no login, no API key.",
+  "aha_metric_label": "Estimated Fraud Loss Savings/Month",
+  "free_tier_limit": "5 simulations free per week",
+  "paywall_trigger": "Projected monthly fraud loss > R$2,000 triggers upgrade modal",
+  "pricing_anchor_roi": "At $49/mo you can recover up to R$6 000/month – a 12× ROI.",
+  "faq_items": [
+    {
+      "question": "Como o simulador calcula a perda com fraudes de devolução?",
+      "answer": "Ele combina seu ticket médio, volume de pedidos, taxa de devolução atual, taxa de detecção de fraude e perda média por fraude para projetar o custo mensal."
+    },
+    {
+      "question": "Preciso conectar minha loja ou fornecer API‑key?",
+      "answer": "Não. Basta inserir os números chave no simulador e o cálculo é feito localmente em 10 segundos."
+    },
+    {
+      "question": "O que acontece se eu ultrapassar o limite gratuito?",
+      "answer": "Ao exceder 5 simulações semanais ou ao gerar um cenário com perda > R$2 000, o modal de upgrade PIX/Stripe é exibido."
+    },
+    {
+      "question": "Posso exportar o relatório para a equipe?",
+      "answer": "Sim. Use a ação save_fraud_report para gerar um PDF ou CSV compartilhável."
+    }
+  ],
+  "seo_keywords": [
+    "perda por fraude de devolução",
+    "simulador de fraude de retorno ecommerce",
+    "como reduzir fraudes de devolução",
+    "custo fraude de devolução Brasil",
+    "ecommerce retorno fraudulento cálculo"
+  ],
+  "whatsapp_share_text": "Acabei de descobrir que estou perdendo R$3.200/mês com fraudes de devolução. Teste você também no Apify Store – 10 segundos, sem login!",
+  "critic_score": 82,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 19,
+    "organic_seo_whatsapp_viral": 17,
+    "daily_weekly_retention": 10,
+    "low_marketplace_gatekeeping": 18
+  }
+}
